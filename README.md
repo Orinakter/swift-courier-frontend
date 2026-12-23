@@ -18,10 +18,10 @@
 </p>
 
 <p>
-  <a href="https://github.com/Hayder987/swift-courier-backend">Backend Repository</a> ·
-  <a href="https://swiftcourier-backend.vercel.app">Backend API</a> ·
-  <a href="https://hayder4290.vercel.app">Portfolio</a> ·
-  <a href="https://github.com/Hayder987">GitHub Profile</a>
+  <a href="https://github.com/Orinakter/swift-courier-backend">Backend Repository</a> ·
+  <a href="#">Backend API</a> ·
+  <a href="#">Portfolio</a> ·
+  <a href="https://github.com/Orinakter">GitHub Profile</a>
 </p>
 
 </div>
@@ -92,7 +92,7 @@
 
 **SwiftCourier** is a role-based courier and logistics management platform designed to digitise and organise the complete parcel delivery workflow. Customers can create shipments and manage payments, couriers can handle assigned pickup and delivery jobs, and administrators can manage day-to-day logistics operations from a centralised interface.
 
-This repository contains the **frontend application**, built with Next.js App Router, React, TypeScript, and Tailwind CSS. It connects to a versioned REST API provided by the [SwiftCourier backend](https://github.com/Hayder987/swift-courier-backend).
+This repository contains the **frontend application**, built with Next.js App Router, React, TypeScript, and Tailwind CSS. It connects to a versioned REST API provided by the [SwiftCourier backend](https://github.com/Orinakter/swift-courier-backend).
 
 ### The problem it solves
 
@@ -342,7 +342,7 @@ Before running the project, make sure you have:
 ### 1. Clone the repository
 
 ```bash
-git clone <your-frontend-repository-url>
+git clone <https://github.com/Orinakter/swift-courier-frontend>
 cd swift-courier-frontend
 ```
 
@@ -580,8 +580,8 @@ The generated static site is placed in `out/`. Deploy that directory to a static
 
 ### Connected backend
 
-- **Repository:** [Hayder987/swift-courier-backend](https://github.com/Hayder987/swift-courier-backend)
-- **Backend URL:** [swiftcourier-backend.vercel.app](https://swiftcourier-backend.vercel.app)
+<!-- - **Repository:** [Hayder987/swift-courier-backend](https://github.com/Hayder987/swift-courier-backend)
+- **Backend URL:** [swiftcourier-backend.vercel.app](https://swiftcourier-backend.vercel.app) -->
 
 The backend URL is included as the project's configured endpoint; its live availability and individual endpoint health should be checked separately.
 
@@ -624,26 +624,25 @@ No `LICENSE` file was identified in the supplied project documentation. Unless a
 
 <div align="center">
 
-### Hayder Ali
+### Orin Akther
 **Full Stack Developer**
 
 <p>
-  <a href="mailto:hayderbd4290@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-  <a href="https://github.com/Hayder987"><img src="https://img.shields.io/badge/GitHub-Hayder987-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
-  <a href="https://www.linkedin.com/in/hayder-ali-bb9175349"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://hayder4290.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Visit%20Website-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
+  <a href="mailto:orin.akter9013@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://github.com/Orinakter"><img src="https://img.shields.io/badge/GitHub-orin akther-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
+  <a href="https://www.linkedin.com/in/orinakter23/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <!-- <a href="https://hayder4290.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Visit%20Website-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a> -->
 </p>
 
 </div>
 
 | Contact | Details |
 |---|---|
-| Email | [hayderbd4290@gmail.com](mailto:hayderbd4290@gmail.com) |
-| Phone | +8801771814597 |
-| GitHub | [github.com/Hayder987](https://github.com/Hayder987) |
-| LinkedIn | [hayder-ali-bb9175349](https://www.linkedin.com/in/hayder-ali-bb9175349) |
-| Portfolio | [hayder4290.vercel.app](https://hayder4290.vercel.app) |
-| Backend Repository | [swift-courier-backend](https://github.com/Hayder987/swift-courier-backend) |
+| Email | [orin.akter9013@gmail.com](mailto:orin.akter9013@gmail.com) |
+| GitHub | [github.com/Orinakter](https://github.com/Orinakter) |
+| LinkedIn | [orinakter23](https://www.linkedin.com/in/orinakter23/) |
+<!-- | Portfolio | [hayder4290.vercel.app](https://hayder4290.vercel.app) | -->
+| Backend Repository | [swift-courier-backend](https://github.com/Orinakter/swift-courier-backend) |
 
 ---
 
@@ -651,6 +650,6 @@ No `LICENSE` file was identified in the supplied project documentation. Unless a
 
 **SwiftCourier — Bringing shipment creation, courier operations, tracking, and logistics administration into one platform.**
 
-Built with ❤️ by [Hayder Ali](https://github.com/Hayder987).
+Built with ❤️ by [Orin Akther](https://github.com/Orinakter).
 
 </div>
