@@ -20,7 +20,7 @@
 <p>
   <a href="https://github.com/Orinakter/swift-courier-backend">Backend Repository</a> ·
   <a href="#">Backend API</a> ·
-  <a href="#">Portfolio</a> ·
+  <a href="https://orin-my-profile.vercel.app">Portfolio</a> ·
   <a href="https://github.com/Orinakter">GitHub Profile</a>
 </p>
 
