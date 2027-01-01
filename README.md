@@ -18,8 +18,9 @@
 </p>
 
 <p>
+  <a href="https://swift-courier-frontend-rust.vercel.app">Live Frontend</a> ·
+  <a href="https://swift-courier-backend.vercel.app">Backend API</a> ·
   <a href="https://github.com/Orinakter/swift-courier-backend">Backend Repository</a> ·
-  <a href="#">Backend API</a> ·
   <a href="https://orin-my-profile.vercel.app">Portfolio</a> ·
   <a href="https://github.com/Orinakter">GitHub Profile</a>
 </p>
@@ -84,7 +85,7 @@
 - [Roadmap](#-roadmap)
 - [Contributing](#-contributing)
 - [License](#-license)
-- [Author](#-author)
+- [About the Developer](#-about-the-developer)
 
 ---
 
@@ -342,11 +343,9 @@ Before running the project, make sure you have:
 ### 1. Clone the repository
 
 ```bash
-git clone <https://github.com/Orinakter/swift-courier-frontend>
+git clone https://github.com/Orinakter/swift-courier-frontend.git
 cd swift-courier-frontend
 ```
-
-Replace `<your-frontend-repository-url>` with the actual URL of your frontend repository.
 
 ### 2. Install dependencies
 
@@ -448,6 +447,7 @@ The frontend consumes the versioned REST API through a shared `ofetch` client. T
 | `PATCH` | `/shipments/admin-status/:shipmentId` | Update shipment status as an admin |
 | `PATCH` | `/shipments/courier-status/:shipmentId` | Update shipment status as a courier |
 | `PATCH` | `/shipments/assign/:shipmentId` | Assign a courier to a shipment |
+| `GET` | `/shipments/track/:trackingNumber` | Public sanitized shipment tracking lookup (powers `/track`) |
 
 Shipment queries can include pagination, sorting, search, status, pickup/delivery zone, date filter, and shipment type where supported by the API.
 
@@ -578,12 +578,24 @@ The generated static site is placed in `out/`. Deploy that directory to a static
 - [ ] Confirm all required public assets are committed.
 - [ ] Build and test the deployed frontend against the production API.
 
-### Connected backend
+### Connected backend & live deployments
 
-<!-- - **Repository:** [Hayder987/swift-courier-backend](https://github.com/Hayder987/swift-courier-backend)
-- **Backend URL:** [swiftcourier-backend.vercel.app](https://swiftcourier-backend.vercel.app) -->
+- **Frontend URL:** [swift-courier-frontend-rust.vercel.app](https://swift-courier-frontend-rust.vercel.app)
+- **Backend Repository:** [Orinakter/swift-courier-backend](https://github.com/Orinakter/swift-courier-backend)
+- **Backend API URL:** [swift-courier-backend.vercel.app](https://swift-courier-backend.vercel.app)
+- **Public Shipment Tracking Page:** [`/track`](https://swift-courier-frontend-rust.vercel.app/track) (linked from `/about` and header navigation)
 
-The backend URL is included as the project's configured endpoint; its live availability and individual endpoint health should be checked separately.
+> **Google OAuth Note:** Ensure both `https://swift-courier-frontend-rust.vercel.app` and `http://localhost:3000` are listed under **Authorized JavaScript origins** for the configured `NEXT_PUBLIC_GOOGLE_CLIENT_ID` in Google Cloud Console.
+
+### Demo tracking numbers
+
+When the backend demo seed (`npm run seed:demo`) is applied, visitors can test public tracking immediately on [`/track`](https://swift-courier-frontend-rust.vercel.app/track):
+
+- `SC-DEMO-2026-1001` — Delivered (DHA → CTG)
+- `SC-DEMO-2026-1002` — Out for Delivery (DHA → SYL)
+- `SC-DEMO-2026-1003` — In Transit (CTG → DHA)
+- `SC-DEMO-2026-1004` — Picked Up (DHA → RAJ)
+- `SC-DEMO-2026-1005` — Pending Assignment (SYL → DHA)
 
 ---
 
@@ -620,29 +632,31 @@ No `LICENSE` file was identified in the supplied project documentation. Unless a
 
 ---
 
-## 👨‍💻 Author
+## 👨‍💻 About the Developer
 
 <div align="center">
 
 ### Orin Akther
-**Full Stack Developer**
+**Full-Stack Developer**
 
 <p>
+  <a href="https://orin-my-profile.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Visit%20Website-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
+  <a href="https://github.com/Orinakter"><img src="https://img.shields.io/badge/GitHub-Orinakter-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
+  <a href="https://www.linkedin.com/in/orinakter23"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:orin.akter9013@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-  <a href="https://github.com/Orinakter"><img src="https://img.shields.io/badge/GitHub-orin akther-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
-  <a href="https://www.linkedin.com/in/orinakter23/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <!-- <a href="https://hayder4290.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Visit%20Website-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a> -->
 </p>
 
 </div>
 
 | Contact | Details |
 |---|---|
+| Name | Orin Akther |
+| Phone | [01987798527](tel:01987798527) |
 | Email | [orin.akter9013@gmail.com](mailto:orin.akter9013@gmail.com) |
+| Portfolio | [orin-my-profile.vercel.app](https://orin-my-profile.vercel.app) |
 | GitHub | [github.com/Orinakter](https://github.com/Orinakter) |
-| LinkedIn | [orinakter23](https://www.linkedin.com/in/orinakter23/) |
-<!-- | Portfolio | [hayder4290.vercel.app](https://hayder4290.vercel.app) | -->
-| Backend Repository | [swift-courier-backend](https://github.com/Orinakter/swift-courier-backend) |
+| LinkedIn | [linkedin.com/in/orinakter23](https://www.linkedin.com/in/orinakter23) |
+| Backend Repository | [Orinakter/swift-courier-backend](https://github.com/Orinakter/swift-courier-backend) |
 
 ---
 

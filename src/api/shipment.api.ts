@@ -1,6 +1,7 @@
 import apiClient from "@/lib/apiClient";
 import type { IApiResponse } from "@/types/api.type";
 import type {
+  IPublicShipmentTracking,
   IShipment,
   IShipmentCreatePayload,
   ShipmentQueryParams,
@@ -70,4 +71,10 @@ export function assignCourier(shipmentId: string) {
   return apiClient(`/shipments/assign/${shipmentId}`, {
     method: "PATCH",
   });
+}
+
+export function trackShipmentByNumber(trackingNumber: string) {
+  return apiClient<IApiResponse<IPublicShipmentTracking>>(
+    `/shipments/track/${encodeURIComponent(trackingNumber.trim())}`,
+  );
 }

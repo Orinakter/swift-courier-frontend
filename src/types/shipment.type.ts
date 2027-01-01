@@ -143,3 +143,28 @@ export interface ICourierShipmentStatusUpdate {
   status: CourierShipmentUpdateStatus;
   note: string;
 }
+
+export type PublicTrackingEvent = {
+  status: ShipmentStatus;
+  note: string | null;
+  createdAt: string;
+};
+
+export type PublicTrackingZone = {
+  name: string;
+  code: string;
+};
+
+export type IPublicShipmentTracking = {
+  trackingNumber: string;
+  parcelName: string;
+  status: ShipmentStatus;
+  parcelWeightGM: string;
+  deliveryFee: string | null;
+  deliveryDistance: string | null;
+  createdAt: string;
+  updatedAt: string;
+  pickupZone: PublicTrackingZone | null;
+  deliveryZone: PublicTrackingZone | null;
+  tracking: PublicTrackingEvent[];
+};

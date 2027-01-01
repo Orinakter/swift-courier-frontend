@@ -46,9 +46,11 @@ export default function RegisterForm() {
           if (!res.success) {
             toast.add({
               title: "Server Failure",
-              description: "Something went wrong. Please try again",
+              description:
+                res.message || "Something went wrong. Please try again",
               type: "error",
             });
+            return;
           }
 
           toast.add({
@@ -125,7 +127,7 @@ export default function RegisterForm() {
                       id={field.name}
                       name={field.name}
                       type="text"
-                      placeholder="Hayder Ali"
+                      placeholder="Orin Akther"
                       className="h-11 pl-10"
                       value={field.state.value}
                       onChange={(e) => field.handleChange(e.target.value)}
@@ -158,7 +160,7 @@ export default function RegisterForm() {
                       id={field.name}
                       name={field.name}
                       type="email"
-                      placeholder="hayderbd095@gmail.com"
+                      placeholder="orin.akter9013@gmail.com"
                       className="h-11 pl-10"
                       value={field.state.value}
                       onChange={(e) => field.handleChange(e.target.value)}

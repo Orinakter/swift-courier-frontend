@@ -4,6 +4,7 @@ import { useQueryClient } from "@tanstack/react-query";
 import { REGEXP_ONLY_DIGITS } from "input-otp";
 import { CheckCircle2, Mail, ShieldCheck } from "lucide-react";
 import { useRouter, useSearchParams } from "next/navigation";
+import type { FetchError } from "ofetch";
 import { useEffect, useState } from "react";
 import { Button } from "@/components/ui/button";
 import {
@@ -84,12 +85,17 @@ export default function VerifyAccountForm() {
         router.push("/");
       },
 
-      onError: (err) => {
+      onError: (err: FetchError) => {
+        const errorMessage =
+          err.data?.message ??
+          err.data?.errors?.[0]?.message ??
+          err.message ??
+          "The verification code is invalid or expired.";
+
         setIsInvalid(true);
         toast.add({
           title: "Verification Failed",
-          description:
-            err.message || "The verification code is invalid or expired.",
+          description: errorMessage,
           type: "error",
         });
       },

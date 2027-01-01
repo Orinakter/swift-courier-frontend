@@ -22,9 +22,9 @@ const FooterThreeBackground = dynamic(() => import("./FooterThreeBackground"), {
 const footerLinks = {
   company: [
     { label: "About Us", href: "/about" },
+    { label: "Track Shipment", href: "/track" },
     { label: "Contact", href: "/contact" },
     { label: "Services", href: "/services" },
-    { label: "Faq", href: "/faq" },
   ],
 
   support: [
@@ -130,25 +130,25 @@ const Footer = () => {
             {/* Contact */}
             <div className="mt-6 space-y-2.5">
               <a
-                href="mailto:hayderbd4290@gmail.com"
+                href="mailto:orin.akter9013@gmail.com"
                 className="group flex items-center gap-3 rounded-lg text-sm text-muted-foreground transition hover:text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#e50914]/40"
               >
                 <span className="flex h-8 w-8 items-center justify-center rounded-lg border border-border/70 bg-muted/60 transition group-hover:border-[#e50914]/30 group-hover:bg-[#e50914]/5 group-hover:text-[#e50914]">
                   <Mail className="h-3.5 w-3.5" />
                 </span>
 
-                <span className="break-all">hayderbd4290@gmail.com</span>
+                <span className="break-all">orin.akter9013@gmail.com</span>
               </a>
 
               <a
-                href="tel:+8801771814597"
+                href="tel:+8801987798527"
                 className="group flex items-center gap-3 rounded-lg text-sm text-muted-foreground transition hover:text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#e50914]/40"
               >
                 <span className="flex h-8 w-8 items-center justify-center rounded-lg border border-border/70 bg-muted/60 transition group-hover:border-[#e50914]/30 group-hover:bg-[#e50914]/5 group-hover:text-[#e50914]">
                   <Phone className="h-3.5 w-3.5" />
                 </span>
 
-                <span>+880 1771814597</span>
+                <span>+880 1987798527</span>
               </a>
 
               <div className="flex items-start gap-3 text-sm text-muted-foreground">
@@ -177,8 +177,8 @@ const Footer = () => {
           {/* Copyright */}
           <div className="flex flex-col gap-1 text-sm text-muted-foreground">
             <p>
-              © {new Date().getFullYear()} SwiftCourier@Hayder. All rights
-              reserved.
+              © {new Date().getFullYear()} SwiftCourier by Orin Akther. All
+              rights reserved.
             </p>
 
             <p className="text-xs">Built for smarter logistics.</p>

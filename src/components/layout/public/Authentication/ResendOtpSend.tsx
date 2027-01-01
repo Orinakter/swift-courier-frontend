@@ -1,4 +1,5 @@
 import { RefreshCw } from "lucide-react";
+import type { FetchError } from "ofetch";
 import { useEffect, useState } from "react";
 import { FieldDescription } from "@/components/ui/field";
 import { toast } from "@/components/ui/toast";
@@ -55,12 +56,18 @@ export const ResendOtpSend = ({ payload }: { payload: IResendOtpPayload }) => {
         });
       },
 
-      onError: (err) => {
+      onError: (err: FetchError) => {
+        const errorMessage =
+          err.data?.message ??
+          err.data?.errors?.[0]?.message ??
+          err.message ??
+          "Something went wrong. Please try again";
+
         toast.add({
           title: `${
             payload.emailVerifyOtp ? "Verification" : "Reset"
           } OTP Resend Failed`,
-          description: err.message || "Something went wrong. Please try again",
+          description: errorMessage,
           type: "error",
         });
       },

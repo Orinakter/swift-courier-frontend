@@ -1,5 +1,6 @@
 import {
   useMutation,
+  useQuery,
   useQueryClient,
   useSuspenseQuery,
 } from "@tanstack/react-query";
@@ -10,6 +11,7 @@ import {
   getAdminShipment,
   getCourierShipment,
   getMyShipment,
+  trackShipmentByNumber,
   updateAdminShipment,
   updateShipmentByCourier,
 } from "@/api/shipment.api";
@@ -115,5 +117,16 @@ export function useAssignCourierShipment(shipmentId: string) {
         });
       }
     },
+  });
+}
+
+export function useTrackShipment(trackingNumber: string) {
+  const normalized = trackingNumber.trim();
+
+  return useQuery({
+    queryKey: ["trackShipment", normalized],
+    queryFn: () => trackShipmentByNumber(normalized),
+    enabled: normalized.length >= 4,
+    retry: false,
   });
 }

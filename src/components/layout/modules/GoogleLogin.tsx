@@ -4,6 +4,7 @@ import { GoogleLogin } from "@react-oauth/google";
 import { useQueryClient } from "@tanstack/react-query";
 import { Loader2 } from "lucide-react";
 import { useRouter } from "next/navigation";
+import type { FetchError } from "ofetch";
 import { toast } from "@/components/ui/toast";
 import { useGoogleOAuth } from "@/hooks";
 
@@ -42,11 +43,16 @@ export default function GoogleLoginComponent() {
           router.push("/");
         },
 
-        onError: (err) => {
+        onError: (err: FetchError) => {
+          const errorMessage =
+            err.data?.message ??
+            err.data?.errors?.[0]?.message ??
+            err.message ??
+            "Something went wrong. Please try again";
+
           toast.add({
             title: "Google OAuth Failed",
-            description:
-              err.message || "Something went wrong. Please try again",
+            description: errorMessage,
             type: "error",
           });
         },
@@ -57,13 +63,14 @@ export default function GoogleLoginComponent() {
   const handleGoogleError = () => {
     toast.add({
       title: "Google OAuth Failed",
-      description: "Something went wrong. Please try again",
+      description:
+        "Google sign-in could not be completed. Please try again or use email and password.",
       type: "error",
     });
   };
 
   return (
-    <div className="w-full">
+    <div className="flex w-full justify-center">
       {isPending ? (
         <button
           type="button"
@@ -78,6 +85,7 @@ export default function GoogleLoginComponent() {
           theme="outline"
           shape="pill"
           text="continue_with"
+          width="320"
           onSuccess={handleGoogleSuccess}
           onError={handleGoogleError}
         />

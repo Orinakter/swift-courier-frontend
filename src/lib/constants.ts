@@ -16,6 +16,10 @@ export const NAV_ITEMS = [
     href: "/services",
   },
   {
+    label: "Track",
+    href: "/track",
+  },
+  {
     label: "FAQs",
     href: "/faq",
   },
