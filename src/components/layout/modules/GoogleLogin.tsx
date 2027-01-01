@@ -67,7 +67,6 @@ export default function GoogleLoginComponent() {
       {isPending ? (
         <button
           type="button"
-          disabled
           className="flex h-10 w-full items-center justify-center gap-2 rounded-full border border-border bg-background px-4 text-sm font-medium text-muted-foreground opacity-80"
         >
           <Loader2 className="h-4 w-4 animate-spin" />
