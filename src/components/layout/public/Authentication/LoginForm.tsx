@@ -105,16 +105,10 @@ export default function LoginForm() {
         router.push("/");
       },
 
-      onError: (err: FetchError) => {
-        const errorMessage =
-          err.data?.message ??
-          err.data?.errors?.[0]?.message ??
-          err.message ??
-          "Something went wrong. Please try again";
-
+      onError: (err) => {
         toast.add({
           title: "Authorization failure",
-          description: errorMessage,
+          description: err.message || "Something went wrong. Please try again",
           type: "error",
         });
       },
